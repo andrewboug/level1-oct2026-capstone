@@ -8,9 +8,9 @@ Create this as your own public **`level1-capstone`** repository and keep the sam
 
 - My GitHub username: andrewboug
 - Actual public repository root URL: [github.com/andrewboug/level1-oct2026-capstone](https://github.com/andrewboug/level1-oct2026-capstone)
-- Character/site title:
-- Existing character with credits / original character:
-- Intended visitor and purpose:
+- Character/site title: The Incomparable Pillsbury Dough Boy
+- Existing character with credits / original character: Pillsbury Dough Boy
+- Intended visitor and purpose: anyone who wants to learn about the PDB
 - Current status: preparation; implementation pending
 
 ## Keep the two assignments separate
