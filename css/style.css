@@ -1,1 +1,8 @@
 /* Shared character-site stylesheet. Implementation pending for Week 8. */
+* {
+  box-sizing: border-box;
+}
+
+h1 {
+  color: blue;
+}
