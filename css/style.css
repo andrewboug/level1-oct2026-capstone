@@ -37,6 +37,8 @@ img {
   height: 300px;
   width: 300px;
   border-radius: 10px;
+  border: 5px solid black;
+  box-shadow: 10px 20px 20px black;
 }
 
 .image-box {
@@ -48,4 +50,17 @@ img {
 p {
   font-size: 30px;
   text-align: center;
+}
+
+.footer {
+  box-sizing: border-box;
+  background-color: white;
+  border: 5px solid black;
+  border-radius: 10px;
+  width: fit-content;
+  padding: 5px;
+  margin: auto;
+  text-align: center;
+  color: black;
+  font-size: 20px;
 }
