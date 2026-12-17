@@ -43,8 +43,28 @@ img {
 
 .image-box {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   padding: 30px;
+}
+
+.image-card {
+  margin: 20px;
+  text-align: center;
+  border: 5px solid black;
+  border-radius: 10px;
+  padding-top: 30px;
+  padding-right: 30px;
+  padding-left: 30px;
+  background-color: white;
+  height: 500px;
+  width: 500px;
+}
+
+.image-description {
+  font-size: 30px;
+  color: black;
+  padding: 5px;
 }
 
 p {
