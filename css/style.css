@@ -3,6 +3,30 @@
   box-sizing: border-box;
 }
 
+body {
+  background-color: blue;
+  color: white;
+  margin: 50px;
+}
+
 h1 {
-  color: blue;
+  color: white;
+  text-align: center;
+}
+
+a {
+  color: white;
+  text-decoration: underline;
+}
+
+.navbar {
+  border: 5px solid white;
+  border-radius: 10px;
+}
+
+.navbar-links {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px;
+  font-size: 30px;
 }
