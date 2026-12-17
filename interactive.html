@@ -26,13 +26,31 @@
       greeting from the Doughboy! Use the search bar below to find recipes by
       name.
     </p>
-    <div id="form-container">
+    <div class="form-container">
       <form id="greeting-form">
         <label for="name">Enter your name:</label>
         <input type="text" id="name" name="name" />
         <button type="submit">Submit</button>
         <p id="feedback" aria-live="polite">Hoo-hoo! What can I call you?</p>
       </form>
+    </div>
+    <div class="form-container" aria-labelledby="finder-title">
+      <h2 id="finder-title">Find a Recipe!</h2>
+      <form id="search-form">
+        <label for="search-input"
+          >Type in a recipe name to make the Doughboy sort them!</label
+        >
+        <input
+          id="search-input"
+          type="search"
+          autocomplete="off"
+          aria-describedby="search-help"
+        />
+        <button type="submit">Sort</button>
+      </form>
+      <p id="search-help">*Leave the search empty to show every recipe.*</p>
+      <p id="result-status" aria-live="polite"></p>
+      <ul id="recipe-list"></ul>
     </div>
   </body>
   <footer>
